@@ -1,0 +1,1 @@
+![https://arma3-servers.net/server/162548/banners/banner-3.png](https://arma3-servers.net/server/162548/banners/banner-3.png)
